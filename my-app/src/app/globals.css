@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --color-brand-black: #0B0B0C;
+  --color-brand-white: #F8F8F8;
+  --color-brand-gold: #D4AF37;
+}
